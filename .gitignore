@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Config (contains user settings / API token)
+config.json
+
+# Backup files
+*.bak
+
+# Temp / OCR test files
+/tmp/
+*.png
+*.jpg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Auto-generated / large binary artifacts
+np
+os
+re
+sys
+json

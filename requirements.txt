@@ -1,0 +1,8 @@
+requests
+
+# Optional — auto-reader (pip install mss opencv-python pytesseract Pillow)
+# Windows: also install Tesseract binary from https://github.com/UB-Mannheim/tesseract/wiki
+mss
+opencv-python
+pytesseract
+Pillow
